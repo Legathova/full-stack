@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Anna Novak",
+    "contact": "anna.novak@example.com",
+    "id": "a3f9c1e8b7d2f4a6"
+  },
+  {
+    "name": "Peter Kral",
+    "contact": "+421901234567",
+    "id": "0f4a9b2c8d7e1a3f"
+  },
+  {
+    "name": "Lucia Horvathova",
+    "contact": "lucia.h@example.org",
+    "id": "9c2e4a7b1f6d8a0e"
+  },
+  {
+    "name": "Martin Sykora",
+    "contact": "martin.sykora@mail.com",
+    "id": "1a7e3c9f0b6d2e4a"
+  },
+  {
+    "name": "Veronika Bielikova",
+    "contact": "+421905678123",
+    "id": "f2e4a9c7b1d6038e"
+  },
+  {
+    "name": "Jakub Toth",
+    "contact": "jakub.toth@example.net",
+    "id": "6b0e4d1f9a2c8e73"
+  },
+  {
+    "name": "Michaela Urbanova",
+    "contact": "michaela.u@mail.com",
+    "id": "8e3f1a9c2b6d047e"
+  },
+  {
+    "name": "Tomas Benko",
+    "contact": "+421944556677",
+    "id": "2d6f9e0a4c1b8e73"
+  },
+  {
+    "name": "Simona Kovacova",
+    "contact": "simona.k@example.com",
+    "id": "7a1c9e2b4f6d803e"
+  },
+  {
+    "name": "Roman Hudec",
+    "contact": "roman.hudec@mail.org",
+    "id": "c9e7a2f4b6d0138e"
+  },
+  {
+    "name": "Natalia Polakova",
+    "contact": "+421910223344",
+    "id": "4f1e8d2b6a9c073e"
+  },
+  {
+    "name": "Filip Malina",
+    "contact": "filip.malina@example.com",
+    "id": "0a2f8e9c1b6d743e"
+  },
+  {
+    "name": "Katarina Vargova",
+    "contact": "katarina.v@mail.net",
+    "id": "9b2d6e8a1c4f703e"
+  },
+  {
+    "name": "Andrej Miklos",
+    "contact": "+421902998877",
+    "id": "6e2a4f8d1c9b703e"
+  },
+  {
+    "name": "Zuzana Hlinkova",
+    "contact": "zuzana.h@example.org",
+    "id": "1f9a6e2d4b8c703e"
+  },
+  {
+    "name": "David Nemec",
+    "contact": "david.nemec@mail.com",
+    "id": "8c6d2a9e1b4f703e"
+  },
+  {
+    "name": "Petra Salamonova",
+    "contact": "+421915667788",
+    "id": "2a8e9c1f6d4b703e"
+  },
+  {
+    "name": "Michal Ruzicka",
+    "contact": "michal.r@example.com",
+    "id": "e9c1b2a6d8f4703e"
+  },
+  {
+    "name": "Ivana Dvorakova",
+    "contact": "ivana.d@mail.org",
+    "id": "c1e9a2f6b8d4703e"
+  },
+  {
+    "name": "Samuel Krupa",
+    "contact": "+421908112233",
+    "id": "b8c6e1a9d2f4703e"
+  }
+]
